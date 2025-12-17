@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/server">
+        <input type="checkbox" id = "age" name="age">
+        <label for="age"> iam 18+</label>
+        <button>submit</button>
+        <!-- radio button -->
+         <hr>
+        <div>
+            <input type="radio" name = "fruit" id="apple" value = "apple">
+            <label for="apple"> Apple</label>
+              <input type="radio" name = "fruit" id="mango" value = "mango">
+            <label for="mango"> mango</label>
+              <input type="radio" name = "fruit" id="grapes" value = "grapes">
+            <label for="grapes"> grapes</label>
+        </div>
+        <!-- multiple checkboxes -->
+         <hr>
+         <div>
+            choose your subjects:
+            <input type="checkbox" id = "maths" name="subjects" value="maths">
+        <label for="maths"> maths</label>
+        <input type="checkbox" id = "science" name="subjects" value="science">
+        <label for="science"> science</label>
+        <input type="checkbox" id = "english" name="subjects" value="english">
+        <label for="english"> english</label>
+         </div>
+
+         <!-- drop dowm -->
+        <div>
+            choose your proffesion:
+            <select name="profession" id="profession">
+                <option>select your option</option>
+                <option value="student">student</option>
+                <option value="developer">developer</option>
+                <option value="scientist">scientist</option>
+            </select>
+        </div>
+        <!-- range -->
+         <div>
+            <label for="vol">select your volume: </label>
+            <input type="range"
+             id="vol"
+              min="0"
+               max="100" 
+              name="vol"
+               step="10" 
+               value="70">
+         </div>
+         <br>
+         <!-- text area  -->
+          <div>
+<textarea></textarea>
+<label for="feedback">please give feedback</label>
+<textarea name="feedback" id="feedback" placeholder="write here feedback"></textarea>
+          </div>
+    </form>
+</body>
+</html>
