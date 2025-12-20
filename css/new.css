@@ -1,0 +1,27 @@
+h1
+{
+    text-align: center;
+    text-decoration: double underline;
+     letter-spacing: 9px;
+     font-size: 20px;
+     font-family: fantasy
+
+}
+h3
+{
+    text-align: start;
+    text-decoration: dotted  overline
+}
+h2{
+    font-size: 400;
+    text-decoration: wavy pink line-through
+}
+p{
+    text-align: justify;
+    font-weight: 400;
+    line-height: 1.5;
+   
+}
+a{
+    text-decoration: none;
+}
