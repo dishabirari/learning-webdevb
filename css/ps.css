@@ -1,0 +1,35 @@
+h1{
+     color: pink;      /*element selector */
+
+}
+#greet{
+    color: yellow;    /*id selector*/
+}
+
+.myclass{
+    color: brown;   /* class selector*/
+}
+
+/* neww */
+div p{
+    background-color: black;    /*decendent selector */
+
+}
+.para{
+    background-color: blue;   /* class selector*/
+}
+p{
+    background-color: green;    /*element selector */
+}
+/* neww */
+div.greetDiv{
+    color: green;
+}
+
+.greetDiv p.greet{
+    color: blue;
+
+}
+.greetDiv .greet{
+    color: red;
+}

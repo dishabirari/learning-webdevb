@@ -1,3 +1,6 @@
+h3{
+    background-color: antiquewhite !important;
+}
 /* Universal selector */
 *{
     font-family: 'Courier New';
@@ -62,3 +65,51 @@ input[type]{
 div[id="myid"] p{
     font-size: 20px;
 }
+/* Pseudo-class selectors */
+button:hover{
+      background-color: black;
+    color: white;
+}
+h3:hover{
+text-decoration :overline;
+}
+/* active */
+button:active{
+    background-color: hotpink;
+    color: black;
+
+}
+
+p:active {
+    font-weight: bold;
+    color: green;
+}
+
+input[type="radio"]:checked + label{
+    color: red;
+    font-weight: bold;
+}
+/* nth of type */
+
+div:nth-of-type(2n) {
+    background-color: blanchedalmond;
+}
+/* pseudo element */
+h1::first-letter{
+    color:black;
+}
+p::first-line{
+    color: blue;
+}
+
+p::selection{
+    background-color: limegreen;
+}
+/* cascadeing */
+h3{
+    background-color: yellow;
+}
+h3{
+    background-color: rgb(64, 0, 255);
+}
+/*  nbgfx  */
